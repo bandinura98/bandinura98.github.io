@@ -534,3 +534,5 @@ figure{ margin:0; }
 .lab__sub2{ font-family:var(--f-mono); font-size:13px; letter-spacing:.3em; color:var(--gold); margin:clamp(40px,6vh,64px) 0 18px; }
 .lab__note{ margin-top:14px; font-family:var(--f-mono); font-size:12px; opacity:.8; }
 .lab__note a{ text-decoration:underline; }
+.works__all{ margin-top:22px; font-family:var(--f-mono); font-size:11px; letter-spacing:.2em; }
+.works__all a{ color:var(--gold); }
