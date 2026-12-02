@@ -531,3 +531,6 @@ figure{ margin:0; }
 .credits{ max-width:var(--maxw); margin:18px auto 0; font-family:var(--f-mono); font-size:9.5px; letter-spacing:.04em; line-height:1.7; color:#5d5a54; }
 .credits a{ color:#8a857b; text-decoration:underline; text-underline-offset:2px; }
 .credits a:hover{ color:var(--gold-lit); }
+.lab__sub2{ font-family:var(--f-mono); font-size:13px; letter-spacing:.3em; color:var(--gold); margin:clamp(40px,6vh,64px) 0 18px; }
+.lab__note{ margin-top:14px; font-family:var(--f-mono); font-size:12px; opacity:.8; }
+.lab__note a{ text-decoration:underline; }
