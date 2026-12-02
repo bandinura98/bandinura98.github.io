@@ -137,6 +137,11 @@ window.I18N = {
     'work.a2': 'C# desktop applications',
     'work.a3': 'Backend &amp; service architecture',
     'work.a4': 'Modernising legacy systems',
+    'work.t4': 'PLAYABLE',
+    'work.h4': 'MINESWEEPER, WITH MODS',
+    'work.k4': 'Browser game · vanilla JS · SVG &amp; Canvas',
+    'work.b4': 'Five game modes, square, pentagon and hexagon cells, and a field you can play flat or wrapped around a sphere you spin with your finger. No framework, no build step.',
+    'work.geo': 'Spherical geometry',
 
     'exp.h': 'EXPERIENCE',
     'exp.w1': '2024 — PRESENT',
@@ -289,6 +294,11 @@ window.I18N = {
     'work.a2': 'C# masaüstü uygulamaları',
     'work.a3': 'Backend ve servis mimarisi',
     'work.a4': 'Eski sistemlerin modernizasyonu',
+    'work.t4': 'OYNANABİLİR',
+    'work.h4': 'MODLU MAYIN TARLASI',
+    'work.k4': 'Tarayıcı oyunu · saf JS · SVG ve Canvas',
+    'work.b4': 'Beş oyun modu; kare, beşgen ve altıgen hücreler; düz oynanan ya da parmağınla döndürdüğün bir kürenin üstüne sarılmış bir tarla. Framework yok, derleme adımı yok.',
+    'work.geo': 'Küresel geometri',
 
     'exp.h': 'DENEYİM',
     'exp.w1': '2024 — HÂLEN',
