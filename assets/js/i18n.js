@@ -310,7 +310,7 @@ window.I18N = {
     'work.k4': 'Tarayıcı oyunu · saf JS · SVG ve Canvas',
     'work.b4': 'Beş oyun modu; kare, beşgen ve altıgen hücreler; düz oynanan ya da parmağınla döndürdüğün bir kürenin üstüne sarılmış bir tarla. Framework yok, derleme adımı yok.',
     'work.geo': 'Küresel geometri',
-    'lab.tag': 'MAHALLEDEN TAZE',
+    'lab.tag': 'SEMTİMİZDEN TAZE',
     'lab.h': 'ATÖLYE',
     'lab.sub': 'Yan projeler. Mesai sonrası yazıldı; framework yok, kimseden izin alınmadı.',
     'lab.m.st': 'OYNANABİLİR',

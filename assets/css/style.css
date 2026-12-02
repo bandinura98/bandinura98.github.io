@@ -528,3 +528,6 @@ figure{ margin:0; }
 .drop__go{ margin-top:auto; padding-top:10px; font-family:var(--f-mono); font-size:11px; letter-spacing:.2em; color:var(--gold-lit); }
 .drop:hover .drop__go{ color:#fff; text-shadow:0 0 10px rgba(240,212,133,.7); }
 @media (prefers-reduced-motion:reduce){ .drop,.drop:hover,.drop__pic img,.drop__art{ transition:none; transform:none!important; } }
+.credits{ max-width:var(--maxw); margin:18px auto 0; font-family:var(--f-mono); font-size:9.5px; letter-spacing:.04em; line-height:1.7; color:#5d5a54; }
+.credits a{ color:#8a857b; text-decoration:underline; text-underline-offset:2px; }
+.credits a:hover{ color:var(--gold-lit); }
