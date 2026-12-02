@@ -17,13 +17,17 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;900&family=Archivo+Black&family=JetBrains+Mono:wght@300;400;700&family=Inter:wght@300;400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/techno.css">
 </head>
 
 <body>
 
 <!-- ══════════ ATMOSPHERE ══════════ -->
 <div class="grain" aria-hidden="true"></div>
+<div class="aurora" aria-hidden="true"></div>
 <div class="vignette" aria-hidden="true"></div>
+<div class="scan" aria-hidden="true"></div>
+<div class="hud" id="hud" aria-hidden="true"></div>
 <div class="aura" id="aura" aria-hidden="true"></div>
 <canvas class="dust" id="dust" aria-hidden="true"></canvas>
 
@@ -216,6 +220,36 @@
     </a>
   </div>
   <p class="lab__note reveal" data-i18n="lab.o.note">Unzip, run <b>OutlookAlarm.exe</b>. Needs classic Outlook and the .NET 9 Desktop Runtime. Source: <a href="https://github.com/bandinura98/outlook-mail-alarm" target="_blank" rel="noopener">github.com/bandinura98/outlook-mail-alarm</a></p>
+</section>
+
+<!-- ══════════ THE TEAR ══════════ -->
+<section class="tear" id="tear" aria-label="Old craft, new machine">
+  <div class="tear__stage">
+    <div class="tear__back">
+      <span class="tear__ring" aria-hidden="true"></span>
+      <p data-i18n="tear.b0">&gt; SIGNAL ACQUIRED</p>
+      <h2 data-i18n="tear.b1">NEW MACHINE</h2>
+      <p data-i18n="tear.b2">PLC ONLINE · MARKET OPEN · CODE RUNNING</p>
+    </div>
+    <div class="tear__half tear__half--a" aria-hidden="true">
+      <div class="tear__page"><svg class="tear__sigil" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="92"/><circle cx="100" cy="100" r="74"/><polygon points="100,14 175,144 25,144"/><polygon points="100,186 25,56 175,56"/><circle cx="100" cy="100" r="30"/></svg>
+          <p data-i18n="tear.a0">CHAPTER ZERO</p>
+          <h2 data-i18n="tear.a1">OLD CRAFT</h2>
+          <p data-i18n="tear.a2">Hand, hammer and secret.</p>
+          <p class="tear__hint" data-i18n="tear.hint">KEEP SCROLLING · TEAR THE PAGE</p>
+        </div>
+      <svg class="tear__edge" preserveAspectRatio="none"><path/></svg>
+    </div>
+    <div class="tear__half tear__half--b" aria-hidden="true">
+      <div class="tear__page"><svg class="tear__sigil" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="92"/><circle cx="100" cy="100" r="74"/><polygon points="100,14 175,144 25,144"/><polygon points="100,186 25,56 175,56"/><circle cx="100" cy="100" r="30"/></svg>
+          <p data-i18n="tear.a0">CHAPTER ZERO</p>
+          <h2 data-i18n="tear.a1">OLD CRAFT</h2>
+          <p data-i18n="tear.a2">Hand, hammer and secret.</p>
+          <p class="tear__hint" data-i18n="tear.hint">KEEP SCROLLING · TEAR THE PAGE</p>
+        </div>
+      <svg class="tear__edge" preserveAspectRatio="none"><path/></svg>
+    </div>
+  </div>
 </section>
 
 <!-- ══════════ I. PROFILE ══════════ -->

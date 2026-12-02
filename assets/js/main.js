@@ -225,8 +225,8 @@
         r: Math.random() * 1.3 + 0.25,
         vx: (Math.random() - 0.5) * 0.12,
         vy: -(Math.random() * 0.22 + 0.04),
-        a: Math.random() * 0.4 + 0.08,
-        gold: Math.random() > 0.35
+        a: Math.random() * 0.5 + 0.15,
+        c: [[245,196,13],[17,224,250],[234,28,227]][Math.floor(Math.random() * 3)]
       }));
     };
 
@@ -239,8 +239,20 @@
         if (m.x > innerWidth + 6) m.x = -6;
         ctx.beginPath();
         ctx.arc(m.x, m.y, m.r, 0, Math.PI * 2);
-        ctx.fillStyle = m.gold ? `rgba(201,162,39,${m.a})` : `rgba(180,140,255,${m.a * 0.8})`;
+        ctx.fillStyle = `rgba(${m.c[0]},${m.c[1]},${m.c[2]},${m.a})`;
         ctx.fill();
+      }
+      // constellation: faint neon threads between nearby motes
+      ctx.lineWidth = 0.6;
+      for (let i = 0; i < motes.length; i++) {
+        const p = motes[i];
+        for (let j = i + 1; j < motes.length; j++) {
+          const q = motes[j], dx = p.x - q.x, dy = p.y - q.y, d2 = dx * dx + dy * dy;
+          if (d2 < 15000) {
+            ctx.strokeStyle = `rgba(${p.c[0]},${p.c[1]},${p.c[2]},${(1 - d2 / 15000) * 0.22})`;
+            ctx.beginPath(); ctx.moveTo(p.x, p.y); ctx.lineTo(q.x, q.y); ctx.stroke();
+          }
+        }
       }
       requestAnimationFrame(tick);
     };
