@@ -536,3 +536,24 @@ figure{ margin:0; }
 .lab__note a{ text-decoration:underline; }
 .works__all{ margin-top:22px; font-family:var(--f-mono); font-size:11px; letter-spacing:.2em; }
 .works__all a{ color:var(--gold); }
+
+/* ── cinematic scroll (assets/js/cinema.js) ─────────────── */
+html.cine{ scroll-behavior:auto; }
+html.lenis, html.lenis body{ height:auto; }
+.lenis.lenis-smooth{ scroll-behavior:auto !important; }
+.lenis.lenis-stopped{ overflow:hidden; }
+html.cine .hero__sigil, html.cine .hero__name span, html.cine .hero__portrait{ will-change:transform,opacity; }
+#work.cine-h{ max-width:none; min-height:100vh; display:flex; flex-direction:column; justify-content:center; overflow:hidden;
+  padding-top:clamp(70px,9vh,110px); padding-bottom:clamp(30px,5vh,60px); }
+#work.cine-h .sec__head, #work.cine-h .works__all{ width:100%; max-width:var(--maxw); margin-inline:auto; padding-inline:0; }
+#work.cine-h .sec__head{ margin-bottom:clamp(22px,3.5vh,44px); }
+#work.cine-h .works{ display:flex; gap:18px; width:max-content; padding-left:max(0px, calc((100vw - var(--maxw)) / 2 - var(--pad))); will-change:transform; }
+#work.cine-h .work{ width:clamp(300px,26vw,380px); flex:none; }
+#work.cine-h .work--lead{ width:clamp(420px,38vw,560px); }
+#work.cine-h .sec__head h2{ font-size:clamp(40px,5.2vw,76px); }
+#work.cine-h .works{ align-items:stretch; }
+#work.cine-h .work{ padding:22px 24px; }
+#work.cine-h .work h3{ font-size:clamp(20px,1.9vw,30px); margin-top:14px; }
+#work.cine-h .work p{ font-size:13px; margin-bottom:12px; }
+#work.cine-h .work__kind{ margin-bottom:10px; }
+@media (max-height:760px){ #work.cine-h .sec__sub{ display:none; } }
