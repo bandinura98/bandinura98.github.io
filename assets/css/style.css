@@ -493,3 +493,38 @@ figure{ margin:0; }
   .frame--wide{ aspect-ratio:4/3!important; }
   .foot{ justify-content:flex-start; }
 }
+
+/* ══════════ THE LAB — side-project drops ══════════ */
+.lab{ position:relative; z-index:2; padding:clamp(70px,10vh,120px) var(--pad) 0; max-width:var(--maxw); margin-inline:auto; }
+.lab__head{ margin-bottom:clamp(28px,4vw,48px); }
+.lab__head h2{ font-family:var(--f-display); font-size:clamp(54px,10vw,128px); line-height:.86; letter-spacing:-.03em;
+  background:linear-gradient(180deg,var(--gold-lit) 0%,var(--gold) 55%,#7a5a0c 100%); -webkit-background-clip:text; background-clip:text; color:transparent;
+  filter:drop-shadow(0 4px 0 #000) drop-shadow(0 0 24px rgba(201,162,39,.25)); }
+.lab__spray{ display:inline-block; font-family:var(--f-display); font-size:clamp(14px,1.8vw,20px); letter-spacing:.06em; color:#ff3b3b;
+  transform:rotate(-4deg); margin-bottom:8px; text-shadow:0 0 1px #ff3b3b,0 0 12px rgba(255,59,59,.55),2px 2px 0 #000; }
+.lab__grid{ display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr)); gap:clamp(18px,2.4vw,28px); }
+.drop{ position:relative; display:flex; flex-direction:column; background:#0b0b10; border:2px solid #000; border-radius:6px; overflow:hidden;
+  box-shadow:0 0 0 1px rgba(201,162,39,.35),8px 8px 0 #000,0 30px 60px -30px rgba(201,162,39,.35);
+  transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s; }
+.drop:hover{ transform:translate(-4px,-6px) rotate(-.6deg); box-shadow:0 0 0 2px var(--gold),12px 14px 0 #000,0 40px 70px -30px rgba(201,162,39,.55); }
+.drop:nth-child(2):hover{ transform:translate(-4px,-6px) rotate(.6deg); }
+.drop:focus-visible{ outline:3px solid var(--gold-lit); outline-offset:4px; }
+.drop__pic{ position:relative; aspect-ratio:16/10; overflow:hidden; border-bottom:2px solid #000; background:#111; }
+.drop__pic svg,.drop__pic img{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; display:block; }
+.drop__pic img{ filter:contrast(1.15) saturate(.85); transition:transform .6s cubic-bezier(.2,.8,.2,1),filter .4s; }
+.drop:hover .drop__pic img,.drop:hover .drop__art{ transform:scale(1.06); }
+.drop:hover .drop__pic img{ filter:contrast(1.1) saturate(1.05); }
+.drop__art{ transition:transform .6s cubic-bezier(.2,.8,.2,1); }
+.drop__pic::after{ content:""; position:absolute; inset:0; pointer-events:none;
+  background:linear-gradient(180deg,transparent 45%,rgba(0,0,0,.75)),repeating-linear-gradient(0deg,rgba(255,255,255,.035) 0 1px,transparent 1px 3px); }
+.drop__sticker{ position:absolute; z-index:2; top:14px; left:14px; transform:rotate(-6deg); font-family:var(--f-display); font-size:12px; letter-spacing:.08em;
+  color:#000; background:var(--gold-lit); padding:6px 10px; border:2px solid #000; box-shadow:3px 3px 0 #000; }
+.drop__sticker--red{ background:#ff3b3b; color:#fff; transform:rotate(5deg); left:auto; right:14px; }
+.drop__body{ position:relative; padding:20px 22px 22px; display:flex; flex-direction:column; gap:8px; flex:1;
+  background:linear-gradient(135deg,rgba(201,162,39,.06),transparent 40%),#0b0b10; }
+.drop__no{ position:absolute; top:-26px; right:16px; font-family:var(--f-display); font-size:44px; line-height:1; color:transparent; -webkit-text-stroke:1.5px var(--gold); opacity:.9; }
+.drop h3{ font-family:var(--f-display); font-size:clamp(22px,2.4vw,30px); line-height:1.02; letter-spacing:-.01em; color:var(--bone); }
+.drop p{ margin:0; font-size:14px; color:#a9a49a; max-width:48ch; }
+.drop__go{ margin-top:auto; padding-top:10px; font-family:var(--f-mono); font-size:11px; letter-spacing:.2em; color:var(--gold-lit); }
+.drop:hover .drop__go{ color:#fff; text-shadow:0 0 10px rgba(240,212,133,.7); }
+@media (prefers-reduced-motion:reduce){ .drop,.drop:hover,.drop__pic img,.drop__art{ transition:none; transform:none!important; } }
