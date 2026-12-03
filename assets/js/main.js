@@ -281,3 +281,35 @@
   const yr = $('#yr');
   if (yr) yr.textContent = String(new Date().getFullYear());
 })();
+
+/* Lab projects with data-panel open in a side panel; ctrl/middle click still opens the page */
+(() => {
+  const side = document.getElementById('side'), frame = document.getElementById('sideFrame'), ext = document.getElementById('sideExt');
+  if (!side) return;
+  let last = null;
+  const url = (base) => base + '?theme=esoteric&lang=' + (document.documentElement.lang === 'tr' ? 'tr' : 'en');
+  function open(a) {
+    last = a;
+    const u = url(a.dataset.panel);
+    if (frame.dataset.src !== u) { frame.src = u; frame.dataset.src = u; }
+    ext.href = u;
+    side.classList.add('on'); side.setAttribute('aria-hidden', 'false');
+    document.documentElement.style.overflow = 'hidden';
+    if (window.__lenis) window.__lenis.stop();
+    setTimeout(() => side.querySelector('.side__x').focus(), 60);
+  }
+  function close() {
+    if (!side.classList.contains('on')) return;
+    side.classList.remove('on'); side.setAttribute('aria-hidden', 'true');
+    document.documentElement.style.overflow = '';
+    if (window.__lenis) window.__lenis.start();
+    if (last) last.focus({ preventScroll: true });
+  }
+  document.querySelectorAll('a[data-panel]').forEach((a) => a.addEventListener('click', (e) => {
+    if (e.ctrlKey || e.metaKey || e.shiftKey || e.button !== 0) return;
+    e.preventDefault(); open(a);
+  }));
+  side.querySelectorAll('[data-side-close]').forEach((b) => b.addEventListener('click', close));
+  addEventListener('keydown', (e) => { if (e.key === 'Escape') close(); });
+  addEventListener('message', (e) => { if (e.origin === location.origin && e.data === 'side-close') close(); });
+})();

@@ -193,6 +193,25 @@
         <span class="drop__go" data-i18n="lab.open">OPEN THE MAP ↗</span>
       </div>
     </a>
+
+    <a class="drop reveal" href="solitaire/" data-panel="solitaire/" style="--d:.16s">
+      <div class="drop__pic">
+        <svg class="drop__art" viewBox="0 0 320 200" aria-hidden="true" preserveAspectRatio="xMidYMid slice">
+          <rect width="320" height="200" fill="#170f33"/>
+          <g stroke="#f5c40d" stroke-width="2"><rect x="96" y="44" width="70" height="98" rx="9" fill="#f3e6c4" transform="rotate(-10 131 93)"/><rect x="150" y="50" width="70" height="98" rx="9" fill="#21154a" transform="rotate(8 185 99)"/></g>
+          <text x="128" y="104" font-size="40" text-anchor="middle" fill="#9b1c2c" transform="rotate(-10 131 93)">♥</text>
+          <text x="186" y="110" font-size="30" text-anchor="middle" fill="#f5c40d" transform="rotate(8 185 99)">☉</text>
+        </svg>
+        <img src="assets/img/card-solitaire.jpg" alt="Screenshot of Arcana Solitaire in the esoteric theme" loading="lazy" onerror="this.remove()">
+        <span class="drop__sticker" data-i18n="lab.s.st">54 GAMES</span>
+      </div>
+      <div class="drop__body">
+        <span class="drop__no">#03</span>
+        <h3 data-i18n="lab.s.h">ARCANA SOLITAIRE</h3>
+        <p data-i18n="lab.s.d">Klondike, Spider, FreeCell, Pyramid, TriPeaks and 49 more. Soft rounded cards, three themes: standard, esoteric, dark.</p>
+        <span class="drop__go" data-i18n="lab.s.go">DEAL ME IN →</span>
+      </div>
+    </a>
   </div>
 
   <h3 class="lab__sub2 reveal" data-i18n="lab.inst">INSTALLABLE · WINDOWS</h3>
@@ -770,6 +789,18 @@
 </section>
 
 </main>
+
+<aside class="side" id="side" aria-hidden="true">
+  <div class="side__scrim" data-side-close></div>
+  <div class="side__panel" role="dialog" aria-modal="true" aria-labelledby="sideH">
+    <div class="side__bar">
+      <strong id="sideH">ARCANA SOLITAIRE</strong>
+      <a class="side__ext" id="sideExt" href="solitaire/" target="_blank" rel="noopener" data-i18n="side.ext">NEW TAB ↗</a>
+      <button class="side__x" type="button" data-side-close aria-label="Close">×</button>
+    </div>
+    <iframe id="sideFrame" title="Arcana Solitaire"></iframe>
+  </div>
+</aside>
 
 <script src="assets/js/i18n.js"></script>
 <script src="assets/js/main.js"></script>
